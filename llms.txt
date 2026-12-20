@@ -1,0 +1,41 @@
+# Apex Outsourcers
+
+> Apex Outsourcers provides dedicated recruitment support (RPO support) to staffing and recruiting agencies. Trained associates handle candidate sourcing, business development research, candidate outreach, CRM/ATS upkeep and back-office work as an extension of the agency's team. Engagements are part-time, full-time, project-based or hourly, and start with a one-week free trial.
+
+Website: https://www.apexoutsourcers.com/
+Contact: info@apexoutsourcers.com (or the "Book a Call" form on the homepage)
+
+## Services
+
+- Candidate Sourcing: dedicated sourcers work live requisitions daily with Boolean and X-ray search and hand over screened shortlists. Common skills sourced: React, Python, Java, AWS, Node.js, .NET, Salesforce, UI/UX.
+- Business Development Research: research into companies, hiring signals (new job posts, funding rounds, leadership hires, office openings, expansion) and decision-makers, delivered as verified prospect lists, contact maps and hiring alerts.
+- Candidate Outreach: sequenced email, LinkedIn InMail, LinkedIn message, phone and follow-up campaigns, with replies routed to the recruiter.
+- CRM & ATS Support: data cleansing, de-duplication and pipeline-stage updates in Bullhorn, Loxo, JobDiva, Ceipal, Crelate, Zoho, HubSpot, Salesforce and Vincere.
+- Marketing Support: digital marketing, content and social media, and lead generation.
+- Website Development: conversion-focused websites, landing pages and maintenance.
+- Back-Office Support: onboarding paperwork, compliance documents, right-to-work checks and timesheet administration.
+- Customer Support: customer inquiries, email and chat support, and ticket management.
+
+## Engagement models
+
+- Part-Time: a dedicated recruitment associate, 4 hours a day.
+- Full-Time: a dedicated recruitment associate, 7 hours a day.
+- Project-Based: a defined project (for example database cleanup, market mapping or a sourcing push) with agreed scope, timeline and deliverables.
+- Hourly: pay-as-you-use support for urgent or short-term work.
+- Free trial: one week, before any commitment.
+
+## Why agencies choose Apex Outsourcers
+
+- Associates trained specifically for staffing and recruitment workflows, not general virtual assistance.
+- Works inside the agency's existing tools, processes and communication style.
+- Regular tracking, quality checks and communication.
+
+## Tools we work with
+
+LinkedIn Recruiter, LinkedIn Sales Navigator, Indeed, CareerBuilder, Bullhorn, PCRecruiter, Loxo, Crelate, Top Echelon Big Biller, Encore, Apollo, ZoomInfo, ContactOut, SignalHire, SalesQL, SourceWhale, Juicebox and Noon.
+
+## Pages
+
+- [Home](https://www.apexoutsourcers.com/): services, engagement models, FAQ and contact form
+- [Privacy Policy](https://www.apexoutsourcers.com/privacy)
+- [Terms of Use](https://www.apexoutsourcers.com/terms)

@@ -1,0 +1,9 @@
+# robots.txt for apexoutsourcers.com
+# All search engines and AI assistants (Googlebot, Bingbot, GPTBot, OAI-SearchBot,
+# ChatGPT-User, PerplexityBot, ClaudeBot, Claude-SearchBot, Google-Extended,
+# Applebot and others) are welcome to read the whole site.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.apexoutsourcers.com/sitemap.xml
